@@ -109,7 +109,7 @@
           return b[a2];
         });
       }
-      var P3 = /\/+/g;
+      var P2 = /\/+/g;
       function Q2(a, b) {
         return "object" === typeof a && null !== a && null != a.key ? escape("" + a.key) : b.toString(36);
       }
@@ -130,9 +130,9 @@
                 h2 = true;
             }
         }
-        if (h2) return h2 = a, c = c(h2), a = "" === d ? "." + Q2(h2, 0) : d, I3(c) ? (e2 = "", null != a && (e2 = a.replace(P3, "$&/") + "/"), R3(c, b, e2, "", function(a2) {
+        if (h2) return h2 = a, c = c(h2), a = "" === d ? "." + Q2(h2, 0) : d, I3(c) ? (e2 = "", null != a && (e2 = a.replace(P2, "$&/") + "/"), R3(c, b, e2, "", function(a2) {
           return a2;
-        })) : null != c && (O2(c) && (c = N3(c, e2 + (!c.key || h2 && h2.key === c.key ? "" : ("" + c.key).replace(P3, "$&/") + "/") + a)), b.push(c)), 1;
+        })) : null != c && (O2(c) && (c = N3(c, e2 + (!c.key || h2 && h2.key === c.key ? "" : ("" + c.key).replace(P2, "$&/") + "/") + a)), b.push(c)), 1;
         h2 = 0;
         d = "" === d ? "." : d + ":";
         if (I3(a)) for (var g = 0; g < a.length; g++) {
@@ -420,10 +420,10 @@
       var N3 = false;
       var O2 = null;
       var L2 = -1;
-      var P3 = 5;
+      var P2 = 5;
       var Q2 = -1;
       function M2() {
-        return exports.unstable_now() - Q2 < P3 ? false : true;
+        return exports.unstable_now() - Q2 < P2 ? false : true;
       }
       function R3() {
         if (null !== O2) {
@@ -474,7 +474,7 @@
         A2 || z3 || (A2 = true, I3(J2));
       };
       exports.unstable_forceFrameRate = function(a) {
-        0 > a || 125 < a ? console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported") : P3 = 0 < a ? Math.floor(1e3 / a) : 5;
+        0 > a || 125 < a ? console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported") : P2 = 0 < a ? Math.floor(1e3 / a) : 5;
       };
       exports.unstable_getCurrentPriorityLevel = function() {
         return y;
@@ -3528,7 +3528,7 @@
       var Jh = false;
       var Kh = 0;
       var Lh = 0;
-      function P3() {
+      function P2() {
         throw Error(p(321));
       }
       function Mh(a, b) {
@@ -3859,7 +3859,7 @@
           Cc2(a, c);
         }
       }
-      var Rh = { readContext: eh, useCallback: P3, useContext: P3, useEffect: P3, useImperativeHandle: P3, useInsertionEffect: P3, useLayoutEffect: P3, useMemo: P3, useReducer: P3, useRef: P3, useState: P3, useDebugValue: P3, useDeferredValue: P3, useTransition: P3, useMutableSource: P3, useSyncExternalStore: P3, useId: P3, unstable_isNewReconciler: false };
+      var Rh = { readContext: eh, useCallback: P2, useContext: P2, useEffect: P2, useImperativeHandle: P2, useInsertionEffect: P2, useLayoutEffect: P2, useMemo: P2, useReducer: P2, useRef: P2, useState: P2, useDebugValue: P2, useDeferredValue: P2, useTransition: P2, useMutableSource: P2, useSyncExternalStore: P2, useId: P2, unstable_isNewReconciler: false };
       var Oh = { readContext: eh, useCallback: function(a, b) {
         Th().memoizedState = [a, void 0 === b ? null : b];
         return a;
@@ -8557,15 +8557,15 @@
       d = Pe2(d);
       var p = d.fill, f2 = d.align, g = d.sign, b = d.symbol, m = d.zero, v = d.width, L2 = d.comma, $ = d.precision, M2 = d.trim, T2 = d.type;
       T2 === "n" ? (L2 = true, T2 = "g") : Wr[T2] || ($ === void 0 && ($ = 12), M2 = true, T2 = "g"), (m || p === "0" && f2 === "=") && (m = true, p = "0", f2 = "=");
-      var j = b === "$" ? n : b === "#" && /[boxX]/.test(T2) ? "0" + T2.toLowerCase() : "", O2 = b === "$" ? r : /[%p]/.test(T2) ? a : "", P3 = Wr[T2], x2 = /[defgprs%]/.test(T2);
+      var j = b === "$" ? n : b === "#" && /[boxX]/.test(T2) ? "0" + T2.toLowerCase() : "", O2 = b === "$" ? r : /[%p]/.test(T2) ? a : "", P2 = Wr[T2], x2 = /[defgprs%]/.test(T2);
       $ = $ === void 0 ? 6 : /[gprs]/.test(T2) ? Math.max(1, Math.min(21, $)) : Math.max(0, Math.min(20, $));
       function S(C) {
         var B2 = j, y = O2, Y, Ot, Fe2;
-        if (T2 === "c") y = P3(C) + y, C = "";
+        if (T2 === "c") y = P2(C) + y, C = "";
         else {
           C = +C;
           var Ve2 = C < 0 || 1 / C < 0;
-          if (C = isNaN(C) ? l2 : P3(Math.abs(C), $), M2 && (C = ya(C)), Ve2 && +C == 0 && g !== "+" && (Ve2 = false), B2 = (Ve2 ? g === "(" ? g : s : g === "-" || g === "(" ? "" : g) + B2, y = (T2 === "s" ? ka[8 + zr / 3] : "") + y + (Ve2 && g === "(" ? ")" : ""), x2) {
+          if (C = isNaN(C) ? l2 : P2(Math.abs(C), $), M2 && (C = ya(C)), Ve2 && +C == 0 && g !== "+" && (Ve2 = false), B2 = (Ve2 ? g === "(" ? g : s : g === "-" || g === "(" ? "" : g) + B2, y = (T2 === "s" ? ka[8 + zr / 3] : "") + y + (Ve2 && g === "(" ? ")" : ""), x2) {
             for (Y = -1, Ot = C.length; ++Y < Ot; ) if (Fe2 = C.charCodeAt(Y), 48 > Fe2 || Fe2 > 57) {
               y = (Fe2 === 46 ? o + C.slice(Y + 1) : C.slice(Y)) + y, C = C.slice(0, Y);
               break;
@@ -9171,12 +9171,12 @@
         return;
       }
       S.type === "swipe" && Math.abs(B2.x) > 40 && Math.abs(B2.x) > Math.abs(B2.y) && $(B2.x < 0 ? 1 : -1);
-    }, P3 = e2[p];
+    }, P2 = e2[p];
     return (0, import_jsx_runtime6.jsxs)("dialog", { ref: a, className: "file-viewer", "data-zoomed": g || void 0, "aria-label": i.photosOf(n), tabIndex: -1, onClick: M2, onCancel: (x2) => {
       x2.preventDefault(), x2.stopPropagation(), v();
     }, onKeyDown: (x2) => {
       x2.key === "Escape" ? (x2.preventDefault(), x2.stopPropagation(), v()) : (x2.key === "ArrowRight" || x2.key === "ArrowLeft") && (x2.preventDefault(), $(x2.key === "ArrowRight" ? 1 : -1));
-    }, children: [(0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-bar", children: (0, import_jsx_runtime6.jsx)(Je2, { className: "file-viewer-button", onClick: v }) }), (0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-stage", onPointerDown: T2, onPointerMove: j, onPointerUp: O2, onPointerCancel: O2, onDragStart: (x2) => x2.preventDefault(), children: (0, import_jsx_runtime6.jsx)("img", { ref: s, src: P3.src, alt: P3.alt, draggable: false }, P3.src) }), (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-footer", children: [e2.length > 1 && (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-steps", children: [(0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.previousPhoto, disabled: p === 0, onClick: () => $(-1), children: bt2 }), (0, import_jsx_runtime6.jsx)("span", { className: "file-viewer-count", "aria-live": "polite", children: i.photoCount(p + 1, e2.length) }), (0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.nextPhoto, disabled: p === e2.length - 1, onClick: () => $(1), children: yt })] }), (0, import_jsx_runtime6.jsxs)("span", { className: "file-viewer-title", children: [n, r && ` \xB7 ${r}`] })] })] });
+    }, children: [(0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-bar", children: (0, import_jsx_runtime6.jsx)(Je2, { className: "file-viewer-button", onClick: v }) }), (0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-stage", onPointerDown: T2, onPointerMove: j, onPointerUp: O2, onPointerCancel: O2, onDragStart: (x2) => x2.preventDefault(), children: (0, import_jsx_runtime6.jsx)("img", { ref: s, src: P2.src, alt: P2.alt, draggable: false }, P2.src) }), (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-footer", children: [e2.length > 1 && (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-steps", children: [(0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.previousPhoto, disabled: p === 0, onClick: () => $(-1), children: bt2 }), (0, import_jsx_runtime6.jsx)("span", { className: "file-viewer-count", "aria-live": "polite", children: i.photoCount(p + 1, e2.length) }), (0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.nextPhoto, disabled: p === e2.length - 1, onClick: () => $(1), children: yt })] }), (0, import_jsx_runtime6.jsxs)("span", { className: "file-viewer-title", children: [n, r && ` \xB7 ${r}`] })] })] });
   }
   var Lt = ["pointerdown", "wheel", "touchstart"];
   function ms({ atStart: e2, atEnd: t, onPrevious: n, onNext: r }) {
@@ -12953,33 +12953,69 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var OWN = "\u062D\u0628\u064A\u0628\u064A";
   var NEWSRC = "__new__";
   var tsum = (list) => list.reduce((s, t) => s + t[2], 0);
-  var P2 = { fill: "none", stroke: "currentColor", strokeWidth: 1.9, strokeLinecap: "round", strokeLinejoin: "round" };
-  function NavIcon({ id: id2, on: on2 }) {
-    const f2 = on2 ? "currentColor" : "none";
-    const fo2 = on2 ? 0.18 : 0;
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { className: "nav-svg", viewBox: "0 0 24 24", width: "26", height: "26", "aria-hidden": "true", children: [
+  function NavDefs() {
+    const g = (id2, a, b, x2 = 0, y2 = 1) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("linearGradient", { id: id2, x1: "0", y1: "0", x2, y2, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("stop", { offset: "0", stopColor: a }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("stop", { offset: "1", stopColor: b })
+    ] }, id2);
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("svg", { width: "0", height: "0", style: { position: "absolute" }, "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("defs", { children: [
+      g("n-roof", "#ff8a8a", "#e0386f"),
+      g("n-wall", "#ffe3a3", "#ffa94d"),
+      g("n-door", "#a78bfa", "#5b34c9"),
+      g("n-plus", "#8ff0a4", "#12b76a"),
+      g("n-p1h", "#ffe0b8", "#f4a259"),
+      g("n-p1b", "#6fb6ff", "#3a6df0"),
+      g("n-p2h", "#ffd6e8", "#f48fb1"),
+      g("n-p2b", "#f6a6ff", "#b44fd6"),
+      g("n-card", "#9ff3dc", "#2cc5a3"),
+      g("n-wal", "#ffc46b", "#ff7a2f"),
+      g("n-clasp", "#fff3bd", "#ffcf3f"),
+      g("n-pg", "#ffffff", "#d9e4ff"),
+      g("n-cov", "#9b7bff", "#4527a0"),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("linearGradient", { id: "n-gloss", x1: "0", y1: "0", x2: "0", y2: "1", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("stop", { offset: "0", stopColor: "#fff", stopOpacity: ".75" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("stop", { offset: "1", stopColor: "#fff", stopOpacity: "0" })
+      ] })
+    ] }) });
+  }
+  function NavIcon({ id: id2 }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("svg", { className: "nav-svg", viewBox: "0 0 32 32", width: "34", height: "34", "aria-hidden": "true", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ellipse", { cx: "16", cy: "29.2", rx: "9.5", ry: "1.8", fill: "#000", opacity: ".2" }),
       id2 === "home" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, fill: f2, fillOpacity: fo2, d: "M3.5 11.2 12 4l8.5 7.2V19a1.5 1.5 0 0 1-1.5 1.5h-3.8v-5.3a1.2 1.2 0 0 0-1.2-1.2h-4a1.2 1.2 0 0 0-1.2 1.2v5.3H5A1.5 1.5 0 0 1 3.5 19z" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, d: "M9 3.2 12 5.8l3-2.6", opacity: "0" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "6", y: "14", width: "20", height: "14", rx: "3.2", fill: "url(#n-wall)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "13", y: "19", width: "6", height: "9", rx: "1.6", fill: "url(#n-door)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M2.8 15.4 14.2 4.6a2.6 2.6 0 0 1 3.6 0l11.4 10.8a1.3 1.3 0 0 1-.9 2.2H3.7a1.3 1.3 0 0 1-.9-2.2z", fill: "url(#n-roof)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M5.5 14.2 14.6 5.6a2 2 0 0 1 2.8 0l4 3.8-12.2 4.8z", fill: "url(#n-gloss)", opacity: ".7" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "20.5", cy: "23", r: ".9", fill: "#fff", opacity: ".9" })
       ] }),
       id2 === "add" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { ...P2, fill: f2, fillOpacity: fo2, cx: "12", cy: "12", r: "8.6" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, d: "M12 8v8M8 12h8" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "16", cy: "15.5", r: "12.5", fill: "url(#n-plus)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ellipse", { cx: "16", cy: "9", rx: "9.5", ry: "5.6", fill: "url(#n-gloss)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "14", y: "8.6", width: "4", height: "14", rx: "2", fill: "#fff" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "9", y: "13.5", width: "14", height: "4", rx: "2", fill: "#fff" })
       ] }),
       id2 === "people" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { ...P2, fill: f2, fillOpacity: fo2, cx: "9", cy: "8.5", r: "3.2" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, d: "M3.2 19.5c.4-3.3 2.8-5.2 5.8-5.2s5.4 1.9 5.8 5.2" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { ...P2, cx: "17", cy: "9.5", r: "2.5" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, d: "M17.2 14.4c2 .2 3.3 1.7 3.6 4" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "22", cy: "11.2", r: "4", fill: "url(#n-p2h)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M14.8 26.5v-2.2a6.6 6.6 0 0 1 6.6-6.6h1.2a6.6 6.6 0 0 1 6.6 6.6v2.2a1.5 1.5 0 0 1-1.5 1.5H16.3a1.5 1.5 0 0 1-1.5-1.5z", fill: "url(#n-p2b)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "11", cy: "10.5", r: "4.8", fill: "url(#n-p1h)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M2.6 27v-2.6a7.2 7.2 0 0 1 7.2-7.2h2.4a7.2 7.2 0 0 1 7.2 7.2V27a1.6 1.6 0 0 1-1.6 1.6H4.2A1.6 1.6 0 0 1 2.6 27z", fill: "url(#n-p1b)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ellipse", { cx: "9.4", cy: "8.4", rx: "2.4", ry: "1.5", fill: "#fff", opacity: ".55" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M4 22.5a7 7 0 0 1 5.8-4.4h2.4a7 7 0 0 1 4 1.4z", fill: "url(#n-gloss)", opacity: ".6" })
       ] }),
       id2 === "bal" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, fill: f2, fillOpacity: fo2, d: "M4 8.5A2.5 2.5 0 0 1 6.5 6H18a1.5 1.5 0 0 1 1.5 1.5V9H6.5A2.5 2.5 0 0 1 4 6.5" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { ...P2, fill: f2, fillOpacity: fo2, x: "3.5", y: "8.5", width: "17", height: "11", rx: "2.6" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "16.2", cy: "14", r: "1.3", fill: "currentColor" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "6.5", y: "4", width: "17", height: "9", rx: "2.4", fill: "url(#n-card)", transform: "rotate(-8 15 8)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "3", y: "9", width: "26", height: "18.5", rx: "4.6", fill: "url(#n-wal)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M7.6 9h16.8a4.6 4.6 0 0 1 4.6 4.6V15H3v-1.4A4.6 4.6 0 0 1 7.6 9z", fill: "url(#n-gloss)", opacity: ".55" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("rect", { x: "18.5", y: "14.8", width: "10.5", height: "7.6", rx: "3.8", fill: "url(#n-clasp)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: "22.7", cy: "18.6", r: "1.7", fill: "#b7791f" })
       ] }),
       id2 === "les" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, fill: f2, fillOpacity: fo2, d: "M12 6.5C10.3 5.2 7.8 4.8 4 5v13c3.8-.2 6.3.2 8 1.5 1.7-1.3 4.2-1.7 8-1.5V5c-3.8-.2-6.3.2-8 1.5z" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { ...P2, d: "M12 6.5v13" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M16 7.2C13.2 5.4 8.6 5 3.2 5.6v18.8c5.4-.6 10 0 12.8 1.8 2.8-1.8 7.4-2.4 12.8-1.8V5.6C23.4 5 18.8 5.4 16 7.2z", fill: "url(#n-cov)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M16 8.6C13.4 7 9.4 6.8 5 7.2v16c4.4-.4 8.4-.2 11 1.4z", fill: "url(#n-pg)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M16 8.6c2.6-1.6 6.6-1.8 11-1.4v16c-4.4-.4-8.4-.2-11 1.4z", fill: "url(#n-pg)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M16 8.6v16", stroke: "#9aa9d8", strokeWidth: ".9" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M7.4 11.2c2-.2 4.2 0 6 .7M7.4 14.6c2-.2 4.2 0 6 .7M18.6 11.9c1.8-.7 4-.9 6-.7M18.6 15.3c1.8-.7 4-.9 6-.7", stroke: "#b5c1e6", strokeWidth: "1", strokeLinecap: "round", fill: "none" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M24.2 5.4v7.4l-2.1-1.5-2.1 1.5V5.6z", fill: "#ff5d8f" })
       ] })
     ] });
   }
@@ -13440,10 +13476,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] })
       ] }),
       tab === "les" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Lessons, {}),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("nav", { className: "exp-nav", role: "tablist", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-nav-in", children: tabs.map((t) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", role: "tab", "aria-selected": tab === t.id, className: `exp-tab${tab === t.id ? " is-on" : ""}`, onClick: () => setTab(t.id), children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "exp-tab-ic", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavIcon, { id: t.id, on: tab === t.id }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "exp-tab-l", children: t.label })
-      ] }, t.id)) }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("nav", { className: "exp-nav", role: "tablist", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavDefs, {}),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-nav-in", children: tabs.map((t) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", role: "tab", "aria-selected": tab === t.id, className: `exp-tab${tab === t.id ? " is-on" : ""}`, onClick: () => setTab(t.id), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "exp-tab-ic", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavIcon, { id: t.id }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "exp-tab-l", children: t.label })
+        ] }, t.id)) })
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-foot", children: T("\u0627\u0644\u0645\u0635\u0627\u0631\u064A\u0641 \u0648\u0627\u0644\u0635\u0648\u0631 \u0645\u062D\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u0648\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0627\u0644\u0644\u064A \u0628\u062A\u0641\u062A\u062D\u064A \u0645\u0646\u0647 \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A\u060C \u0648\u0645\u0634 \u0628\u062A\u0638\u0647\u0631 \u0644\u062D\u062F \u062A\u0627\u0646\u064A. \u0639\u0634\u0627\u0646 \u062A\u0646\u0642\u0644\u064A\u0647\u0627 \u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u062A\u0627\u0646\u064A \u0627\u0633\u062A\u062E\u062F\u0645\u064A \u0627\u0644\u0646\u0633\u062E\u0629 \u0627\u0644\u0627\u062D\u062A\u064A\u0627\u0637\u064A\u0629 \u0641\u064A \u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A \u{1F4BE}") })
     ] }) });
   }

@@ -1,4 +1,4 @@
-const CACHE = 'masareef-v2';
+const CACHE = 'masareef-v3';
 const ASSETS = [
   './',
   'index.html',
@@ -61,16 +61,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // network first (fresh code and styles), fall back to the cache when offline
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((hit) => {
-      const network = fetch(req).then((resp) => {
-        if (resp && (resp.status === 200 || resp.type === 'opaque')) {
-          const copy = resp.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
-        }
-        return resp;
-      });
-      return hit || network.catch(() => hit);
-    })
+    fetch(req).then((resp) => {
+      if (resp && (resp.status === 200 || resp.type === 'opaque')) {
+        const copy = resp.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy));
+      }
+      return resp;
+    }).catch(() => caches.match(req, { ignoreSearch: true }))
   );
 });
