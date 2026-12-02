@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مصاريف البيت</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ff8fc1">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="مصاريف البيت">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="main.css">
+<style>
+html, body { margin: 0; padding: 0; background: #fff7fb; }
+#root:empty { display: block; }
+.splash {
+  min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 12px; font-family: "Cairo", "Segoe UI", sans-serif; color: #c2417f; direction: rtl;
+}
+.splash img { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 8px 24px rgba(214,110,170,.35); }
+.splash .t { font-size: 20px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="root">
+  <div class="splash">
+    <img src="icons/icon-192.png" alt="">
+    <div class="t">مصاريف البيت 💗</div>
+  </div>
+</div>
+<script>
+/* Standalone bridge: replaces the platform File host so the app persists
+   locally on this device (localStorage) with the same window.instinctFile API. */
+(() => {
+  const P = 'masareef.';
+  const request = (method, params) => new Promise((resolve) => {
+    try {
+      if (method === 'local.read') {
+        const key = params && params.key;
+        const v = localStorage.getItem(P + key);
+        resolve(v === null ? { status: 'saved' } : { status: 'saved', value: v });
+        return;
+      }
+      if (method === 'local.write') {
+        localStorage.setItem(P + params.key, String(params.value));
+        resolve({ status: 'saved' });
+        return;
+      }
+      if (method === 'live.read') {
+        resolve({ status: 'ok', seq: 0, data: '{"nodes":{}}' });
+        return;
+      }
+      if (method === 'live.write') {
+        resolve({ status: 'local' });
+        return;
+      }
+      resolve({ status: 'unknown' });
+    } catch (e) {
+      resolve({ status: 'unknown' });
+    }
+  });
+  const readRoute = () => {
+    try { return decodeURIComponent(location.hash.slice(1)) || '/'; } catch (e) { return '/'; }
+  };
+  let lastRoute = readRoute();
+  window.addEventListener('hashchange', () => {
+    const p = readRoute();
+    if (p !== lastRoute) {
+      lastRoute = p;
+      window.dispatchEvent(new CustomEvent('instinct-route', { detail: p }));
+    }
+  });
+  const route = (path) => {
+    if (typeof path !== 'string' || !path.startsWith('/') || path.startsWith('//') || path.length > 2048) return;
+    const h = '#' + encodeURIComponent(path);
+    if (location.hash !== h) {
+      lastRoute = path;
+      try { history.pushState(null, '', h); } catch (e) { location.hash = h; }
+    }
+  };
+  const asset = (name) => new URL(name, location.href).href;
+  const live = Object.freeze({
+    subscribe: () => () => {},
+    hold: () => {},
+    reveal: (req, el) => {
+      try { if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+    }
+  });
+  window.instinctFile = Object.freeze({
+    initialRoute: readRoute(),
+    route,
+    asset,
+    request,
+    live
+  });
+})();
+</script>
+<script src="main.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
