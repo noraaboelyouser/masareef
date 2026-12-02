@@ -1,4 +1,4 @@
-const CACHE = 'masareef-v1';
+const CACHE = 'masareef-v2';
 const ASSETS = [
   './',
   'index.html',
