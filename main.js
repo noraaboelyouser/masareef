@@ -12509,12 +12509,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "\u0623\u062E\u0631\u0649": "Other",
     "\u0645\u0634\u062A\u0631\u064A\u0627\u062A": "Shopping",
     "\u0645\u0646\u0638\u0641\u0627\u062A": "Cleaning",
-    "\u064A\u0648\u0633\u0641": "Youssef",
-    "\u0645\u062D\u0645\u062F": "Mohamed",
-    "\u062C\u064A\u062F\u0627\u0621": "Gaidaa",
-    "\u062C\u0648\u064A\u0631\u064A\u0629": "Gweiria",
-    "\u062D\u0628\u064A\u0628\u064A": "Habibi",
-    "\u0646\u0648\u0646\u062A\u064A": "Nonty",
     "\u0645\u0634 \u0644\u062D\u062F": "Nobody",
     "\u062C\u0646\u064A\u0647": "EGP",
     "\u0648\u0631\u062F\u064A \u{1F338}": "Pink \u{1F338}",
@@ -12589,7 +12583,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "\u0645\u0639\u0631\u0641\u062A\u0634 \u0623\u062D\u0641\u0638 \u0627\u0644\u0635\u0648\u0631\u0629 \u062F\u064A. \u062C\u0631\u0628\u064A \u0635\u0648\u0631\u0629 \u062A\u0627\u0646\u064A\u0629.": "Could not save that photo. Try another one.",
     "\u0632\u0648\u062F\u064A \u0627\u0644\u0631\u0635\u064A\u062F \u064A\u0627 \u0642\u0645\u0631 \u{1F4B0}\u{1F495}": "Add to the balance \u{1F4B0}\u{1F495}",
     "\u0627\u0644\u0645\u0635\u062F\u0631": "Source",
-    "\u{1F499} \u062D\u0628\u064A\u0628\u064A": "\u{1F499} Habibi",
+    "\u{1F499} {own}": "\u{1F499} {own}",
     "\u2795 add+ \u0627\u0633\u0645 \u062C\u062F\u064A\u062F": "\u2795 New name",
     "\u0627\u0633\u0645 \u0627\u0644\u0634\u062E\u0635 (\u062F\u064A\u0646/\u0633\u0644\u0641)": "Person name (debt/loan)",
     "\u0627\u0644\u0639\u0644\u0627\u0645\u0629": "Sign",
@@ -12599,11 +12593,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "\u0645\u0644\u0627\u062D\u0638\u0629 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)": "Note (optional)",
     "\u0632\u0648\u0651\u062F\u064A \u0627\u0644\u0631\u0635\u064A\u062F \u{1F496}": "Add to balance \u{1F496}",
     "\u0627\u0644\u0641\u0644\u0648\u0633 \u0627\u0644\u0644\u064A \u0645\u0646 \u0628\u0631\u0651\u0647 \u0628\u062A\u062A\u062C\u0645\u0639 \u0641\u064A \u0627\u0644\u0631\u0635\u064A\u062F\u060C \u0628\u0633 \u0628\u062A\u062A\u062D\u0633\u0628 \u062F\u064A\u0646 \u0641\u064A \u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u0631\u0635\u064A\u062F.": "Outside money is added to the balance but counted as debt in the balance details.",
-    "\u0641\u0644\u0648\u0633 \u062D\u0628\u064A\u0628\u064A \u0631\u0635\u064A\u062F \u0639\u0627\u062F\u064A.": "Habibi's money is normal balance.",
+    "\u0641\u0644\u0648\u0633 {own} \u0631\u0635\u064A\u062F \u0639\u0627\u062F\u064A.": "{own} money is normal balance.",
     "\u0627\u0645\u0633\u062D\u064A \u0625\u0636\u0627\u0641\u0627\u062A \u0627\u0644\u0631\u0635\u064A\u062F \u0627\u0644\u0642\u062F\u064A\u0645\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u0636\u064A\u0641\u064A \u0623\u0643\u062A\u0631.": "Delete old balance entries before adding more.",
     "\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u0631\u0635\u064A\u062F \u{1F9FE}\u2728": "Balance details \u{1F9FE}\u2728",
     "\u0627\u0644\u0631\u0635\u064A\u062F \u0627\u0644\u0643\u0644\u064A": "Total balance",
-    "\u{1F499} \u0641\u0644\u0648\u0633\u0646\u0627 (\u0627\u0644\u0623\u0633\u0627\u0633\u064A + \u062D\u0628\u064A\u0628\u064A)": "\u{1F499} Our money (base + Habibi)",
+    "\u{1F499} \u0641\u0644\u0648\u0633\u0646\u0627 (\u0627\u0644\u0623\u0633\u0627\u0633\u064A + {own})": "\u{1F499} Our money (base + {own})",
     "\u{1F91D} \u062F\u064A\u0646/\u0633\u0644\u0641 \u0639\u0644\u064A\u0646\u0627 (\u0645\u0646 \u0628\u0631\u0651\u0647)": "\u{1F91D} Debt/loans we owe (outside)",
     "\u{1F6CD}\uFE0F \u0627\u062A\u0635\u0631\u0641 \u0645\u0646 \u0641\u0644\u0648\u0633\u0646\u0627": "\u{1F6CD}\uFE0F Spent from our money",
     "\u{1F605} \u0627\u062A\u0635\u0631\u0641 \u0645\u0646 \u0627\u0644\u062F\u064A\u0646/\u0627\u0644\u0633\u0644\u0641": "\u{1F605} Spent from debt/loans",
@@ -12672,16 +12666,54 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "\u0627\u0644\u062E\u0645\u064A\u0633": "Thursday",
     "\u0627\u0644\u062C\u0645\u0639\u0629": "Friday"
   };
-  var T = (s) => LANG === "en" ? EN[s] ?? s : s;
-  var pn = (p) => T(p);
+  var h53 = (str, seed = 7) => {
+    let h1 = 3735928559 ^ seed, h2 = 1103547991 ^ seed;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ h1 >>> 16, 2246822507) ^ Math.imul(h2 ^ h2 >>> 13, 3266489909);
+    h2 = Math.imul(h2 ^ h2 >>> 16, 2246822507) ^ Math.imul(h1 ^ h1 >>> 13, 3266489909);
+    return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+  };
+  var LEGACY = ["jlubos1ton", "5irnh2oh5m", "2frrffrd3ou", "11mxi9vd6e8", "1owxnmvt3s0", "1in5i3p105p"];
+  var LEGACY_ALIAS = { zpssnkqft7: 2 };
+  var slotOf = (s) => {
+    const m = /^p([0-5])$/.exec(s);
+    if (m) return Number(m[1]);
+    const h2 = h53("masareef:" + s);
+    const i = LEGACY.indexOf(h2);
+    return i >= 0 ? i : LEGACY_ALIAS[h2] ?? -1;
+  };
+  var canon = (s) => {
+    const i = typeof s === "string" ? slotOf(s) : -1;
+    return i >= 0 ? "p" + i : s;
+  };
+  var NAMES = [];
+  var setNames = (n) => {
+    NAMES = Array.isArray(n) ? n : [];
+  };
+  var DEF_AR = ["\u0634\u062E\u0635 \u0661", "\u0634\u062E\u0635 \u0662", "\u0634\u062E\u0635 \u0663", "\u0634\u062E\u0635 \u0664", "\u0641\u0644\u0648\u0633 \u0627\u0644\u0628\u064A\u062A", "\u0634\u062E\u0635 \u0665"];
+  var DEF_EN = ["Person 1", "Person 2", "Person 3", "Person 4", "Home money", "Person 5"];
+  var defName = (i) => (LANG === "en" ? DEF_EN : DEF_AR)[i];
+  var nameOf = (i) => NAMES[i] && NAMES[i].trim() || defName(i);
+  var T = (s) => {
+    const r = LANG === "en" ? EN[s] ?? s : s;
+    return r.indexOf("{own}") >= 0 ? r.split("{own}").join(nameOf(4)) : r;
+  };
+  var pn = (p) => {
+    const i = slotOf(p);
+    return i >= 0 ? nameOf(i) : T(p);
+  };
   var money = (n) => `${(Math.round(n * 100) / 100).toLocaleString("en-US")} ${T("\u062C\u0646\u064A\u0647")}`;
   var dayLabel = (iso) => (/* @__PURE__ */ new Date(iso + "T12:00:00")).toLocaleDateString(LANG === "en" ? "en-GB" : "ar-EG-u-nu-latn", { day: "numeric", month: "short" });
 
   // src/Lessons.tsx
   var import_react30 = __toESM(require_react());
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
-  var KIDS = ["\u064A\u0648\u0633\u0641", "\u0645\u062D\u0645\u062F", "\u062C\u064A\u062F\u0627\u0621", "\u062C\u0648\u064A\u0631\u064A\u0629"];
-  var KICON = { "\u064A\u0648\u0633\u0641": "\u{1F466}", "\u0645\u062D\u0645\u062F": "\u{1F9D2}", "\u062C\u064A\u062F\u0627\u0621": "\u{1F467}", "\u062C\u0648\u064A\u0631\u064A\u0629": "\u{1F469}" };
+  var KIDS = ["p0", "p1", "p2", "p3"];
+  var KICON = { p0: "\u{1F466}", p1: "\u{1F9D2}", p2: "\u{1F467}", p3: "\u{1F469}" };
   var DAYS = ["\u0627\u0644\u0633\u0628\u062A", "\u0627\u0644\u0623\u062D\u062F", "\u0627\u0644\u0627\u062A\u0646\u064A\u0646", "\u0627\u0644\u062A\u0644\u0627\u062A", "\u0627\u0644\u0623\u0631\u0628\u0639", "\u0627\u0644\u062E\u0645\u064A\u0633", "\u0627\u0644\u062C\u0645\u0639\u0629"];
   var toNum = (s) => {
     const latin = s.replace(/[٠-٩]/g, (d) => String("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d))).replace("\u066B", ".").replace(/[^0-9.]/g, "");
@@ -12709,7 +12741,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const kidAvatar = (k3, cls = "") => {
       const i = KIDS.indexOf(k3);
       const src = i >= 0 ? kidPhoto[i] : "";
-      return src ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: `exp-avatar ${cls}`, src, alt: k3 }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: `exp-avatar exp-avatar-emoji ${cls}`, children: KICON[k3] });
+      return src ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: `exp-avatar ${cls}`, src, alt: pn(k3) }) : /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: `exp-avatar exp-avatar-emoji ${cls}`, children: KICON[k3] });
     };
     const ready = savedL.ready && savedS.ready;
     const [kid, setKid] = (0, import_react30.useState)(KIDS[0]);
@@ -12798,7 +12830,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: T("\u23F3 \u0628\u0627\u0642\u064A\u0644\u0647") }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: money(tDue(t) - tPaid(t)) })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ho, { children: tLessons(t).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Bo, { thumbnail: kidPhoto[KIDS.indexOf(l2[1])] ? { src: kidPhoto[KIDS.indexOf(l2[1])], alt: l2[1] } : void 0, name: `${KICON[l2[1]]} ${pn(l2[1])} \xB7 ${l2[3]}`, detail: `${l2[7] ? T("\u{1F4BB} \u0623\u0648\u0646\u0644\u0627\u064A\u0646") : T("\u{1F3E0} \u062E\u0635\u0648\u0635\u064A")} \xB7 ${money(l2[4])} ${isEn() ? "per session" : "\u0644\u0644\u062D\u0635\u0629"} \xB7 ${sched(l2)}`, value: `${isEn() ? "Left" : "\u0628\u0627\u0642\u064A"} ${money(due(l2[0]) - paid(l2[0]))}` }, l2[0])) })
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ho, { children: tLessons(t).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Bo, { thumbnail: kidPhoto[KIDS.indexOf(l2[1])] ? { src: kidPhoto[KIDS.indexOf(l2[1])], alt: pn(l2[1]) } : void 0, name: `${KICON[l2[1]]} ${pn(l2[1])} \xB7 ${l2[3]}`, detail: `${l2[7] ? T("\u{1F4BB} \u0623\u0648\u0646\u0644\u0627\u064A\u0646") : T("\u{1F3E0} \u062E\u0635\u0648\u0635\u064A")} \xB7 ${money(l2[4])} ${isEn() ? "per session" : "\u0644\u0644\u062D\u0635\u0629"} \xB7 ${sched(l2)}`, value: `${isEn() ? "Left" : "\u0628\u0627\u0642\u064A"} ${money(due(l2[0]) - paid(l2[0]))}` }, l2[0])) })
       ] }, t))),
       !byTeacher && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-people les-kids", children: KIDS.map((k3) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("button", { type: "button", className: `exp-person${kid === k3 ? " is-on" : ""}`, onClick: () => {
@@ -12810,7 +12842,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "exp-chip-n", children: pn(k3) })
         ] }, k3)) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-card", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `${pn(kid)}'s lessons \u{1F4DA}\u2728` : `\u062F\u0631\u0648\u0633 ${kid} \u{1F4DA}\u2728` }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `${pn(kid)}'s lessons \u{1F4DA}\u2728` : `\u062F\u0631\u0648\u0633 ${pn(kid)} \u{1F4DA}\u2728` }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-total", children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: T("\u0627\u062A\u062F\u0641\u0639 / \u0627\u0644\u0645\u0637\u0644\u0648\u0628") }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: `${money(kidPaid)} / ${money(kidDue)}` })
@@ -12820,7 +12852,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: money(kidDue - kidPaid) })
           ] })
         ] }),
-        mine.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: isEn() ? `No teachers yet for ${pn(kid)}. Add the first one \u{1F447}` : `\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u062F\u0631\u0633\u064A\u0646 \u0644\u0640 ${kid}. \u0636\u064A\u0641\u064A \u0623\u0648\u0644 \u0645\u062F\u0631\u0633 \u{1F447}` }) : mine.map((l2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-card les-card", children: [
+        mine.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: isEn() ? `No teachers yet for ${pn(kid)}. Add the first one \u{1F447}` : `\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u062F\u0631\u0633\u064A\u0646 \u0644\u0640 ${pn(kid)}. \u0636\u064A\u0641\u064A \u0623\u0648\u0644 \u0645\u062F\u0631\u0633 \u{1F447}` }) : mine.map((l2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-card les-card", children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: `\u{1F469}\u200D\u{1F3EB} ${l2[2]} \xB7 ${l2[3]}` }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: `${l2[7] ? T("\u{1F4BB} \u0623\u0648\u0646\u0644\u0627\u064A\u0646") : T("\u{1F3E0} \u062E\u0635\u0648\u0635\u064A")} \xB7 ${money(l2[4])} ${isEn() ? "per session" : "\u0644\u0644\u062D\u0635\u0629"} \xB7 ${sched(l2)}` }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Ho, { children: [
@@ -12832,7 +12864,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "exp-del", onClick: () => conf === l2[0] ? (delLesson(l2[0]), setConf(null)) : setConf(l2[0]), children: conf === l2[0] ? T("\u0627\u0636\u063A\u0637\u064A \u062A\u0627\u0646\u064A: \u0647\u064A\u062A\u0645\u0633\u062D \u0627\u0644\u0645\u062F\u0631\u0633 \u0648\u062D\u0635\u0635\u0647") : T("\u0645\u0633\u062D \u0627\u0644\u0645\u062F\u0631\u0633") })
         ] }, l2[0])),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card", children: showAdd ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-form", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `New teacher for ${pn(kid)} \u{1F392}` : `\u0645\u062F\u0631\u0633 \u062C\u062F\u064A\u062F \u0644\u0640 ${kid} \u{1F392}` }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `New teacher for ${pn(kid)} \u{1F392}` : `\u0645\u062F\u0631\u0633 \u062C\u062F\u064A\u062F \u0644\u0640 ${pn(kid)} \u{1F392}` }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Kc, { label: T("\u0627\u0633\u0645 \u0627\u0644\u0645\u062F\u0631\u0633"), value: teacher, onChange: setTeacher }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Kc, { label: T("\u0627\u0644\u0645\u0627\u062F\u0629"), value: subject, onChange: setSubject }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zc, { label: T("\u0646\u0648\u0639 \u0627\u0644\u062F\u0631\u0633"), options: [{ value: "0", label: T("\u{1F3E0} \u062E\u0635\u0648\u0635\u064A") }, { value: "1", label: T("\u{1F4BB} \u0623\u0648\u0646\u0644\u0627\u064A\u0646") }], value: mode, onChange: setMode }),
@@ -12868,7 +12900,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] })
         ] }),
         mySess.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-card", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `${pn(kid)}'s sessions \u{1F5D3}\uFE0F` : `\u062D\u0635\u0635 ${kid} \u{1F5D3}\uFE0F` }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "exp-card-h", children: isEn() ? `${pn(kid)}'s sessions \u{1F5D3}\uFE0F` : `\u062D\u0635\u0635 ${pn(kid)} \u{1F5D3}\uFE0F` }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ho, { children: mySess.map((s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-item", children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Bo, { name: `${s[5] === 2 ? "\u{1F4C4} " : s[5] ? "\u2B50 " : ""}${lname(s[1])}`, detail: `${s[6] ? s[6] + " \xB7 " : ""}${kindName(s[5])} \xB7 ${dayLabel(s[2])} \xB7 ${s[4] ? T("\u2705 \u0627\u062A\u062F\u0641\u0639\u062A") : T("\u23F3 \u0644\u0633\u0647")}`, value: money(s[3]) }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "exp-actions", children: [
@@ -12886,8 +12918,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var CATS = ["\u0623\u0643\u0644", "\u062F\u0631\u0648\u0633", "\u0645\u0631\u0627\u0641\u0642 \u0648\u0635\u064A\u0627\u0646\u0629", "\u0623\u062E\u0631\u0649", "\u0645\u0634\u062A\u0631\u064A\u0627\u062A", "\u0645\u0646\u0638\u0641\u0627\u062A"];
   var ORDER = [0, 1, 2, 4, 5, 3];
-  var PEOPLE = ["\u064A\u0648\u0633\u0641", "\u0645\u062D\u0645\u062F", "\u062C\u064A\u062F\u0627\u0621", "\u062C\u0648\u064A\u0631\u064A\u0629", "\u062D\u0628\u064A\u0628\u064A", "\u0646\u0648\u0646\u062A\u064A"];
-  var ICONS = { "\u064A\u0648\u0633\u0641": "\u{1F466}", "\u0645\u062D\u0645\u062F": "\u{1F9D2}", "\u062C\u064A\u062F\u0627\u0621": "\u{1F467}", "\u062C\u0648\u064A\u0631\u064A\u0629": "\u{1F469}", "\u062D\u0628\u064A\u0628\u064A": "\u{1F499}", "\u0646\u0648\u0646\u062A\u064A": "\u{1F338}" };
+  var PEOPLE = ["p0", "p1", "p2", "p3", "p4", "p5"];
+  var ICONS = { p0: "\u{1F466}", p1: "\u{1F9D2}", p2: "\u{1F467}", p3: "\u{1F469}", p4: "\u{1F499}", p5: "\u{1F338}" };
   var lab = (p) => ICONS[p] ? `${ICONS[p]} ${pn(p)}` : pn(p);
   var NONE = "\u0645\u0634 \u0644\u062D\u062F";
   var THEMES = [
@@ -12899,8 +12931,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { id: "classic", name: "\u0643\u0644\u0627\u0633\u064A\u0643 \u{1F4DC}", g1: "#b8956a", g2: "#7a5c2e" },
     { id: "brutal", name: "\u0645\u0631\u062D \u{1F388}", g1: "#ffde59", g2: "#ff6b6b" }
   ];
-  var OLD_NAME = "\u062C\u0627\u064A\u062F\u0627";
-  var NEW_NAME = "\u062C\u064A\u062F\u0627\u0621";
   var MAX_PHOTO = 4500;
   var shrink = (file) => new Promise((resolve, reject) => {
     const fr2 = new FileReader();
@@ -12950,7 +12980,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   var catName = (e2) => e2[2] === 3 && e2[3] ? `${T("\u0623\u062E\u0631\u0649")}: ${e2[3]}` : T(CATS[e2[2]]);
   var sum = (list) => list.reduce((s, e2) => s + e2[4], 0);
-  var OWN = "\u062D\u0628\u064A\u0628\u064A";
+  var OWN = "p4";
   var NEWSRC = "__new__";
   var tsum = (list) => list.reduce((s, t) => s + t[2], 0);
   function NavDefs() {
@@ -13038,6 +13068,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       document.documentElement.dataset.dark = theme.dark ? "true" : "false";
     }, [theme]);
     const [settings, setSettings, savedSettings] = yl("settings.v1", { lang: "ar" });
+    const [names, setNamesState, savedNames] = yl("names.v1", []);
+    setNames(names);
     const lang = settings.lang === "en" ? "en" : "ar";
     setLang(lang);
     (0, import_react31.useEffect)(() => {
@@ -13060,11 +13092,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [photoMsg, setPhotoMsg] = (0, import_react31.useState)("");
     const fileRef = (0, import_react31.useRef)(null);
     const [pickFor, setPickFor] = (0, import_react31.useState)(-1);
-    (0, import_react31.useEffect)(() => {
-      if (savedItems.ready && items.some((e2) => e2[5] === OLD_NAME)) {
-        setItems(items.map((e2) => e2[5] === OLD_NAME ? [e2[0], e2[1], e2[2], e2[3], e2[4], NEW_NAME, e2[6]] : e2));
-      }
-    }, [savedItems.ready, items]);
     const onPick = async (ev) => {
       const f2 = ev.target.files && ev.target.files[0];
       ev.target.value = "";
@@ -13134,7 +13161,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "lessons.v1": lessonsB,
         "lessonlog.v1": sessB,
         "theme.v1": theme,
-        "settings.v1": settings
+        "settings.v1": settings,
+        "names.v1": names
       };
       PHOTO_KEYS.forEach((k3, i) => {
         data2[k3] = photoHooks[i][0];
@@ -13163,8 +13191,30 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           return;
         }
         let applied = 0;
+        const fixNames = () => {
+          const nm = Array.isArray(data2["names.v1"]) ? [...data2["names.v1"]] : [];
+          const grab = (raw) => {
+            if (typeof raw === "string" && !/^p[0-5]$/.test(raw)) {
+              const k3 = slotOf(raw);
+              if (k3 >= 0 && !nm[k3]) nm[k3] = raw;
+            }
+          };
+          data2["expenses.v1"]?.forEach((r) => grab(r[5]));
+          data2["topups.v1"]?.forEach((r) => {
+            if (typeof r[3] === "string" && slotOf(r[3]) === 4) grab(r[3]);
+          });
+          data2["lessons.v1"]?.forEach((r) => grab(r[1]));
+          return nm;
+        };
+        if (Array.isArray(data2["expenses.v1"]) || Array.isArray(data2["topups.v1"]) || Array.isArray(data2["lessons.v1"]) || Array.isArray(data2["names.v1"])) {
+          const nm = fixNames();
+          if (nm.some(Boolean)) {
+            setNamesState(nm);
+            applied++;
+          }
+        }
         if (Array.isArray(data2["expenses.v1"])) {
-          setItems(data2["expenses.v1"]);
+          setItems(data2["expenses.v1"].map((e2) => [e2[0], e2[1], e2[2], e2[3], e2[4], canon(e2[5]), e2[6]]));
           applied++;
         }
         if (typeof data2["balance.v1"] === "number") {
@@ -13172,11 +13222,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           applied++;
         }
         if (Array.isArray(data2["topups.v1"])) {
-          setTops(data2["topups.v1"]);
+          setTops(data2["topups.v1"].map((t) => [t[0], t[1], t[2], slotOf(t[3]) === 4 ? "p4" : t[3], t[4]]));
           applied++;
         }
         if (Array.isArray(data2["lessons.v1"])) {
-          setLessonsB(data2["lessons.v1"]);
+          setLessonsB(data2["lessons.v1"].map((l2) => {
+            const c = l2.slice();
+            c[1] = canon(c[1]);
+            return c;
+          }));
           applied++;
         }
         if (Array.isArray(data2["lessonlog.v1"])) {
@@ -13347,6 +13401,17 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] }, p)) })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-card", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-card-h", children: T("\u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u270F\uFE0F") }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zo, { children: T("\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u0623\u0633\u0645\u0627\u0621 \u0627\u0644\u0644\u064A \u0639\u0627\u064A\u0632\u0627\u0647\u0627. \u0628\u062A\u062A\u062D\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u062F\u0647 \u0628\u0633 \u0648\u0645\u0634 \u0628\u062A\u0638\u0647\u0631 \u0641\u064A \u0627\u0644\u0635\u0641\u062D\u0629 \u0646\u0641\u0633\u0647\u0627.") }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-form", children: PEOPLE.map((p, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Kc, { label: `${ICONS[p]} ${defName(i)}`, value: names[i] || "", onChange: (v) => {
+            if (!savedNames.ready) return;
+            const nm = [...names];
+            while (nm.length < 6) nm.push("");
+            nm[i] = v;
+            setNamesState(nm);
+          } }, p)) })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-card", children: [
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-card-h", children: T("\u0646\u0633\u062E\u0629 \u0627\u062D\u062A\u064A\u0627\u0637\u064A\u0629 \u{1F4BE}") }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zo, { children: T("\u0643\u0644 \u0628\u064A\u0627\u0646\u0627\u062A\u0643 (\u0627\u0644\u0645\u0635\u0627\u0631\u064A\u0641 \u0648\u0627\u0644\u0631\u0635\u064A\u062F \u0648\u0627\u0644\u062F\u0631\u0648\u0633 \u0648\u0627\u0644\u0635\u0648\u0631) \u0645\u062D\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u062F\u0647 \u0628\u0633. \u0646\u0632\u0644\u064A \u0646\u0633\u062E\u0629 \u0643\u0644 \u0641\u062A\u0631\u0629\u060C \u0648\u0644\u0648 \u063A\u064A\u0631\u062A\u064A \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u0627\u0641\u062A\u062D\u064A \u0646\u0641\u0633 \u0627\u0644\u0644\u064A\u0646\u0643 \u0647\u0646\u0627\u0643 \u0648\u0631\u062C\u0639\u064A\u0647\u0627.") }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { ref: restoreRef, type: "file", accept: "application/json,.json", onChange: doRestore, style: { display: "none" } }),
@@ -13406,7 +13471,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-card", children: [
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "exp-card-h", children: T("\u0632\u0648\u062F\u064A \u0627\u0644\u0631\u0635\u064A\u062F \u064A\u0627 \u0642\u0645\u0631 \u{1F4B0}\u{1F495}") }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-form", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zc, { label: T("\u0627\u0644\u0645\u0635\u062F\u0631"), options: [{ value: OWN, label: T("\u{1F499} \u062D\u0628\u064A\u0628\u064A") }, ...sources.map((n) => ({ value: n, label: n })), { value: NEWSRC, label: T("\u2795 add+ \u0627\u0633\u0645 \u062C\u062F\u064A\u062F") }], value: tSrc, onChange: setTSrc }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zc, { label: T("\u0627\u0644\u0645\u0635\u062F\u0631"), options: [{ value: OWN, label: T("\u{1F499} {own}") }, ...sources.map((n) => ({ value: n, label: n })), { value: NEWSRC, label: T("\u2795 add+ \u0627\u0633\u0645 \u062C\u062F\u064A\u062F") }], value: tSrc, onChange: setTSrc }),
             tSrc === NEWSRC && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Kc, { label: T("\u0627\u0633\u0645 \u0627\u0644\u0634\u062E\u0635 (\u062F\u064A\u0646/\u0633\u0644\u0641)"), value: tName, onChange: setTName }),
             isOut && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Zc, { label: T("\u0627\u0644\u0639\u0644\u0627\u0645\u0629"), options: [{ value: "+", label: T("+ \u0633\u0644\u0641\u0629/\u062F\u064A\u0646 \u062C\u0647") }, { value: "-", label: T("- \u0633\u062F\u0627\u062F/\u0631\u062C\u0651\u0639\u0646\u0627") }], value: tSign, onChange: setTSign }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Kc, { label: T("\u0627\u0644\u0645\u0628\u0644\u063A (\u062C\u0646\u064A\u0647)"), value: tAmt, onChange: setTAmt }),
@@ -13417,7 +13482,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Kc, { label: T("\u0645\u0644\u0627\u062D\u0638\u0629 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)"), value: tNote, onChange: setTNote }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "primary", disabled: !(tSrc === OWN ? canTopOwn : canTop), onClick: addTop, children: T("\u0632\u0648\u0651\u062F\u064A \u0627\u0644\u0631\u0635\u064A\u062F \u{1F496}") }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Zo, { children: [
-              isOut ? T("\u0627\u0644\u0641\u0644\u0648\u0633 \u0627\u0644\u0644\u064A \u0645\u0646 \u0628\u0631\u0651\u0647 \u0628\u062A\u062A\u062C\u0645\u0639 \u0641\u064A \u0627\u0644\u0631\u0635\u064A\u062F\u060C \u0628\u0633 \u0628\u062A\u062A\u062D\u0633\u0628 \u062F\u064A\u0646 \u0641\u064A \u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u0631\u0635\u064A\u062F.") : T("\u0641\u0644\u0648\u0633 \u062D\u0628\u064A\u0628\u064A \u0631\u0635\u064A\u062F \u0639\u0627\u062F\u064A."),
+              isOut ? T("\u0627\u0644\u0641\u0644\u0648\u0633 \u0627\u0644\u0644\u064A \u0645\u0646 \u0628\u0631\u0651\u0647 \u0628\u062A\u062A\u062C\u0645\u0639 \u0641\u064A \u0627\u0644\u0631\u0635\u064A\u062F\u060C \u0628\u0633 \u0628\u062A\u062A\u062D\u0633\u0628 \u062F\u064A\u0646 \u0641\u064A \u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u0631\u0635\u064A\u062F.") : T("\u0641\u0644\u0648\u0633 {own} \u0631\u0635\u064A\u062F \u0639\u0627\u062F\u064A."),
               " ",
               savedTops.message
             ] }),
@@ -13431,7 +13496,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: money(totalBal) })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Ho, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: T("\u{1F499} \u0641\u0644\u0648\u0633\u0646\u0627 (\u0627\u0644\u0623\u0633\u0627\u0633\u064A + \u062D\u0628\u064A\u0628\u064A)"), value: money(ownIn) }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: T("\u{1F499} \u0641\u0644\u0648\u0633\u0646\u0627 (\u0627\u0644\u0623\u0633\u0627\u0633\u064A + {own})"), value: money(ownIn) }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: T("\u{1F91D} \u062F\u064A\u0646/\u0633\u0644\u0641 \u0639\u0644\u064A\u0646\u0627 (\u0645\u0646 \u0628\u0631\u0651\u0647)"), value: money(debt) }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: T("\u{1F6CD}\uFE0F \u0627\u062A\u0635\u0631\u0641 \u0645\u0646 \u0641\u0644\u0648\u0633\u0646\u0627"), value: money(spentOwn) }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: T("\u{1F605} \u0627\u062A\u0635\u0631\u0641 \u0645\u0646 \u0627\u0644\u062F\u064A\u0646/\u0627\u0644\u0633\u0644\u0641"), value: money(spentDebt) }),
@@ -13454,7 +13519,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             money(balance),
             "."
           ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ho, { children: sortedTops.map((t) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-item", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: t[3] === OWN ? T("\u{1F499} \u062D\u0628\u064A\u0628\u064A") : `\u{1F91D} ${t[3]}`, detail: `${t[4] ? t[4] + " \xB7 " : ""}${t[3] === OWN ? T("\u0631\u0635\u064A\u062F") : t[2] >= 0 ? T("\u062F\u064A\u0646/\u0633\u0644\u0641") : T("\u0633\u062F\u0627\u062F")} \xB7 ${dayLabel(t[1])}`, value: signed(t[2]) }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Bo, { name: t[3] === OWN ? T("\u{1F499} {own}") : `\u{1F91D} ${t[3]}`, detail: `${t[4] ? t[4] + " \xB7 " : ""}${t[3] === OWN ? T("\u0631\u0635\u064A\u062F") : t[2] >= 0 ? T("\u062F\u064A\u0646/\u0633\u0644\u0641") : T("\u0633\u062F\u0627\u062F")} \xB7 ${dayLabel(t[1])}`, value: signed(t[2]) }),
             tEdit === t[0] ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "exp-actions", children: [
               /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { className: "les-date", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: T("\u0627\u0644\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062C\u062F\u064A\u062F") }),
